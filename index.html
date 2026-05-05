@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baronesas Açaí: Fabricante Industrial | Caixas 5L e 10L para Atacado</title>
+  <meta name="description" content="Açaí cremoso direto da fábrica. Caixas de 5L e 10L com textura padronizada, estoque garantido e preço de fabricante. Sem intermediários." />
+
+  <!-- Favicon SVG inline — B dourado em fundo vermelho açaí -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23250606'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Georgia%2C serif' font-weight='700' font-size='20' fill='%23D4AF37'%3EB%3C/text%3E%3C/svg%3E" />
+  <link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23250606'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Georgia%2C serif' font-weight='700' font-size='20' fill='%23D4AF37'%3EB%3C/text%3E%3C/svg%3E" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            acai:    '#3D0B0B',
+            acaiDk:  '#250606',
+            acaiMd:  '#5C1010',
+            acaiLt:  '#7A1C1C',
+            berry:   '#4B0082',
+            gold:    '#D4AF37',
+            goldDk:  '#B8940F',
+            goldLt:  '#EDD87A',
+            cream:   '#FAF8F5',
+            dark:    '#111111',
+          },
+          fontFamily: {
+            sans:     ['Inter', 'system-ui', 'sans-serif'],
+            display:  ['Fraunces', 'Georgia', 'serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Fontes: Inter + Fraunces (display serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ─── Scrollbar ─── */
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-thumb { background: #3D0B0B; border-radius: 3px; }
+
+    /* ─── Top accent gold line ─── */
+    .top-accent {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+      height: 2px;
+      background: linear-gradient(90deg, transparent 0%, #D4AF37 25%, #EDD87A 50%, #D4AF37 75%, transparent 100%);
+      opacity: .65;
+      pointer-events: none;
+    }
+
+    /* ─── Navbar scroll states ─── */
+    #site-header {
+      transition: background .35s ease, border-color .35s ease, box-shadow .35s ease;
+    }
+    #site-header.at-top {
+      background: rgba(28,4,4,0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(212,175,55,0.08);
+    }
+    #site-header.scrolled {
+      background: rgba(28,4,4,0.94);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(212,175,55,0.22);
+      box-shadow: 0 6px 32px rgba(0,0,0,0.45);
+    }
+    .nav-inner { transition: height .35s ease; }
+
+    /* ─── Brand wordmark ─── */
+    .brand-wordmark {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 700;
+      letter-spacing: .14em;
+      line-height: 1;
+    }
+    .brand-sub {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      letter-spacing: .32em;
+      font-size: 9px;
+      line-height: 1;
+    }
+    .brand-sep {
+      width: 1px; height: 28px;
+      background: linear-gradient(to bottom, transparent, rgba(212,175,55,.4), transparent);
+    }
+
+    /* ─── Nav links editorial ─── */
+    .nav-link {
+      position: relative;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.62);
+      padding: 4px 0;
+      transition: color .25s ease;
+    }
+    .nav-link::after {
+      content: ''; position: absolute;
+      bottom: -2px; left: 50%;
+      width: 0; height: 1.5px;
+      background: #D4AF37;
+      transition: width .35s ease, left .35s ease;
+    }
+    .nav-link:hover, .nav-link.active { color: #EDD87A; }
+    .nav-link:hover::after, .nav-link.active::after {
+      width: 100%; left: 0;
+    }
+
+    /* ─── Phone pill ─── */
+    .phone-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 14px;
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 999px;
+      color: rgba(255,255,255,.65);
+      font-size: 12px; font-weight: 500;
+      transition: border-color .25s ease, color .25s ease, background .25s ease;
+    }
+    .phone-pill:hover {
+      border-color: rgba(212,175,55,.45);
+      color: #EDD87A;
+      background: rgba(212,175,55,.05);
+    }
+
+    /* ─── CTA navbar pill ─── */
+    .cta-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #1c0404;
+    }
+
+    /* ─── Hambúrguer mobile button ─── */
+    .menu-btn-icon {
+      width: 42px; height: 42px;
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 999px;
+      transition: border-color .25s ease, color .25s ease;
+    }
+    .menu-btn-icon:hover { border-color: rgba(212,175,55,.4); color: #EDD87A; }
+    .menu-btn-icon[aria-expanded="true"] { color: #D4AF37; border-color: rgba(212,175,55,.5); }
+
+    /* ─── Mobile menu smooth ─── */
+    #mobile-menu {
+      overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+      transition: max-height .4s ease, opacity .3s ease;
+    }
+    #mobile-menu.open { max-height: 540px; opacity: 1; }
+
+    /* ─── Hero gradient mesh ─── */
+    .hero-mesh {
+      background:
+        radial-gradient(ellipse at 0% 0%,   rgba(37,6,6,0.98)   0%,  transparent 55%),
+        radial-gradient(ellipse at 100% 100%, rgba(75,0,130,0.35) 0%,  transparent 50%),
+        radial-gradient(ellipse at 100% 0%,  rgba(212,175,55,0.06) 0%, transparent 40%),
+        linear-gradient(160deg, rgba(37,6,6,0.92) 40%, rgba(61,11,11,0.6) 100%);
+    }
+
+    /* ─── Botão dourado ─── */
+    .btn-gold {
+      background: linear-gradient(135deg, #C9A227 0%, #E8CB6A 50%, #C9A227 100%);
+      background-size: 200% 200%;
+      transition: background-position .4s ease, transform .2s ease, box-shadow .2s ease;
+    }
+    .btn-gold:hover {
+      background-position: right center;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(212,175,55,.4);
+    }
+    .btn-gold:active { transform: translateY(0); }
+
+    /* ─── Card lift ─── */
+    .lift { transition: transform .3s ease, box-shadow .3s ease; }
+    .lift:hover { transform: translateY(-6px); box-shadow: 0 28px 56px rgba(37,6,6,.16); }
+
+    /* ─── Hover pote (imagem produto) ─── */
+    .pote-img { transition: transform .4s ease; }
+    .lift:hover .pote-img { transform: scale(1.04) rotate(0.8deg); }
+
+    /* ─── WhatsApp pulse ─── */
+    @keyframes wapulse {
+      0%   { box-shadow: 0 0 0 0 rgba(37,211,102,.55); }
+      70%  { box-shadow: 0 0 0 14px rgba(37,211,102,0); }
+      100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+    }
+    .wa-pulse { animation: wapulse 2.2s infinite; }
+
+    /* ─── Linha decorativa dourada ─── */
+    .aurum::after {
+      content:''; display:block; width:48px; height:3px;
+      background: #D4AF37; margin-top:14px; border-radius:2px;
+    }
+    .aurum-c::after {
+      content:''; display:block; width:48px; height:3px;
+      background: #D4AF37; margin:14px auto 0; border-radius:2px;
+    }
+
+    /* ─── Stat counter ─── */
+    .stat-num { font-variant-numeric: tabular-nums; }
+
+    /* ─── Logo blend ─── */
+    .logo-blend img {
+      -webkit-mask-image: radial-gradient(ellipse 78% 78% at 50% 50%, black 30%, rgba(0,0,0,.6) 55%, transparent 80%);
+              mask-image: radial-gradient(ellipse 78% 78% at 50% 50%, black 30%, rgba(0,0,0,.6) 55%, transparent 80%);
+      filter: drop-shadow(0 0 32px rgba(212,175,55,.45)) drop-shadow(0 0 8px rgba(212,175,55,.2)) brightness(1.05) contrast(1.06);
+      mix-blend-mode: lighten;
+    }
+
+    /* ─── Scroll reveal ─── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .65s ease, transform .65s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: .1s; }
+    .reveal-delay-2 { transition-delay: .2s; }
+    .reveal-delay-3 { transition-delay: .3s; }
+    .reveal-delay-4 { transition-delay: .4s; }
+
+    /* ─── Divisor SVG (wave) ─── */
+    .wave-divider { display: block; width: 100%; overflow: hidden; line-height: 0; }
+
+    /* ─── Hero parallax image ─── */
+    .hero-parallax { will-change: transform; }
+
+    /* ─── Macro bg decorativo ─── */
+    .macro-bg {
+      background-image: url('https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=1200&auto=format&fit=crop&q=60');
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* ─── font-display helper ─── */
+    .font-display { font-family: 'Fraunces', Georgia, serif; }
+  </style>
+</head>
+
+<body class="font-sans bg-cream text-dark antialiased">
+
+<!-- ═══ BOTÃO FLUTUANTE WHATSAPP ═══ -->
+<a
+  href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20sou%20%5BNome%5D%20e%20gostaria%20de%20solicitar%20a%20tabela%20de%20pre%C3%A7os%20da%20Baronesas%20para%20o%20meu%20neg%C3%B3cio."
+  target="_blank" rel="noopener noreferrer"
+  class="wa-pulse fixed bottom-6 right-6 z-50 flex items-center gap-2.5 bg-[#25D366] text-white text-sm font-bold px-4 py-3 rounded-full shadow-2xl"
+  aria-label="Falar com consultor no WhatsApp"
+>
+  <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.526 5.845L.057 23.998l6.303-1.652A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.733.979.995-3.638-.234-.374A9.818 9.818 0 1112 21.818z"/>
+  </svg>
+  <span class="hidden sm:inline">Consultor Online</span>
+</a>
+
+
+<!-- Top accent gold line -->
+<div class="top-accent" aria-hidden="true"></div>
+
+<!-- ═══ HEADER ═══ -->
+<header id="site-header" class="sticky top-0 z-40 at-top">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+    <div class="nav-inner flex items-center justify-between gap-6" style="height:88px;">
+
+      <!-- Brand: wordmark editorial + crown ornament -->
+      <a href="#" class="flex items-center gap-3 shrink-0 group" aria-label="Baronesas Açaí">
+        <!-- Crown SVG ornament -->
+        <svg class="w-7 h-7 text-gold shrink-0 transition-transform group-hover:scale-110" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+          <path d="M4 22 L2 9 L9 14 L16 5 L23 14 L30 9 L28 22 Z" stroke="currentColor" stroke-width="0.6" stroke-linejoin="round"/>
+          <circle cx="2" cy="9" r="1.4"/>
+          <circle cx="16" cy="5" r="1.4"/>
+          <circle cx="30" cy="9" r="1.4"/>
+          <rect x="4" y="24" width="24" height="2.2" rx=".5"/>
+        </svg>
+        <div class="flex flex-col">
+          <span class="brand-wordmark text-gold text-xl sm:text-[22px]">BARONESAS</span>
+          <span class="brand-sub text-white/45 mt-1">INDÚSTRIA · AÇAÍ</span>
+        </div>
+      </a>
+
+      <!-- Nav links desktop -->
+      <nav class="hidden md:flex items-center gap-9 lg:gap-12">
+        <a href="#produtos"   data-section="produtos"   class="nav-link">Produtos</a>
+        <a href="#revendedor" data-section="revendedor" class="nav-link">Margem de Revenda</a>
+        <a href="#logistica"  data-section="logistica"  class="nav-link">Localização</a>
+      </nav>
+
+      <!-- Right cluster: phone + CTA (lg+) -->
+      <div class="hidden lg:flex items-center gap-3 shrink-0">
+        <a href="tel:+5516991415249" class="phone-pill">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 6.75z"/>
+          </svg>
+          (16) 99141-5249
+        </a>
+        <a href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20sou%20%5BNome%5D%20e%20gostaria%20de%20solicitar%20a%20tabela%20de%20pre%C3%A7os%20da%20Baronesas%20para%20o%20meu%20neg%C3%B3cio."
+           target="_blank" rel="noopener noreferrer"
+           class="btn-gold cta-pill">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.526 5.845L.057 23.998l6.303-1.652A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.733.979.995-3.638-.234-.374A9.818 9.818 0 1112 21.818z"/>
+          </svg>
+          Tabela de Preços
+        </a>
+      </div>
+
+      <!-- CTA só md (sem telefone) -->
+      <a href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20sou%20%5BNome%5D%20e%20gostaria%20de%20solicitar%20a%20tabela%20de%20pre%C3%A7os%20da%20Baronesas%20para%20o%20meu%20neg%C3%B3cio."
+         target="_blank" rel="noopener noreferrer"
+         class="hidden md:inline-flex lg:hidden btn-gold cta-pill shrink-0">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+          <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.526 5.845L.057 23.998l6.303-1.652A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.733.979.995-3.638-.234-.374A9.818 9.818 0 1112 21.818z"/>
+        </svg>
+        Tabela
+      </a>
+
+      <!-- Hambúrguer mobile -->
+      <button id="menu-btn" class="md:hidden menu-btn-icon text-white" aria-label="Menu" aria-expanded="false">
+        <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden border-t border-gold/15">
+      <nav class="flex flex-col gap-1 py-5 px-1">
+        <a href="#produtos"   class="flex items-center justify-between text-white/75 hover:text-gold hover:bg-white/5 px-3 py-3 rounded-lg text-xs font-semibold uppercase tracking-[0.18em] transition-all">
+          Produtos
+          <svg class="w-4 h-4 opacity-30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+        </a>
+        <a href="#revendedor" class="flex items-center justify-between text-white/75 hover:text-gold hover:bg-white/5 px-3 py-3 rounded-lg text-xs font-semibold uppercase tracking-[0.18em] transition-all">
+          Margem de Revenda
+          <svg class="w-4 h-4 opacity-30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+        </a>
+        <a href="#logistica"  class="flex items-center justify-between text-white/75 hover:text-gold hover:bg-white/5 px-3 py-3 rounded-lg text-xs font-semibold uppercase tracking-[0.18em] transition-all">
+          Localização
+          <svg class="w-4 h-4 opacity-30" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+        </a>
+        <div class="border-t border-white/10 mt-3 pt-4 flex flex-col gap-2.5">
+          <a href="tel:+5516991415249" class="flex items-center gap-2 text-white/60 hover:text-gold px-3 py-2 text-sm font-medium transition-colors">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 6.75z"/>
+            </svg>
+            (16) 99141-5249
+          </a>
+          <a href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20sou%20%5BNome%5D%20e%20gostaria%20de%20solicitar%20a%20tabela%20de%20pre%C3%A7os%20da%20Baronesas%20para%20o%20meu%20neg%C3%B3cio."
+             target="_blank" rel="noopener noreferrer"
+             class="btn-gold inline-flex items-center justify-center gap-2 text-acaiDk font-black text-xs px-5 py-3.5 rounded-full uppercase tracking-[0.14em]">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.526 5.845L.057 23.998l6.303-1.652A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.733.979.995-3.638-.234-.374A9.818 9.818 0 1112 21.818z"/>
+            </svg>
+            Tabela de Preços
+          </a>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+<!-- ═══ HERO ═══ -->
+<section class="relative min-h-[95vh] flex items-center overflow-hidden bg-acaiDk">
+
+  <!-- Gradient mesh — substitui overlay flat -->
+  <div class="hero-mesh absolute inset-0 z-10"></div>
+
+  <!-- Pote visível só na metade direita (desktop), parallax -->
+  <div class="absolute right-0 top-0 bottom-0 w-1/2 hidden lg:block z-0">
+    <img
+      src="pote-10l.png"
+      alt=""
+      aria-hidden="true"
+      class="hero-parallax absolute inset-0 w-full h-full object-contain object-right opacity-[0.18]"
+      loading="eager"
+    />
+  </div>
+
+  <!-- Blur berry fundo direito -->
+  <div class="absolute top-1/3 right-1/4 w-64 h-64 rounded-full bg-berry/12 blur-3xl hidden lg:block z-0"></div>
+
+
+  <!-- Conteúdo hero -->
+  <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-24 lg:pt-14 lg:pb-36">
+    <div class="max-w-2xl">
+
+      <!-- Badge -->
+      <div class="inline-flex items-center gap-2 bg-berry/20 border border-berry/40 text-[#C9B8FF] text-[11px] font-bold tracking-[.18em] uppercase px-4 py-1.5 rounded-full mb-7">
+        <span class="w-2 h-2 rounded-full bg-[#C9B8FF] animate-pulse inline-block"></span>
+        Açaí Congelado Tipo A · Fabricante Industrial · Atacado B2B
+      </div>
+
+      <h1 class="text-white font-black text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.05] tracking-tight mb-6">
+        Mais Margem.<br/>
+        Menos Intermediários.<br/>
+        <span class="font-display italic text-gold font-normal">Açaí Direto da Fábrica</span><br/>
+        <span class="text-white/80 text-3xl sm:text-4xl lg:text-[2.6rem]">em Caixas de 5L e 10L.</span>
+      </h1>
+
+      <p class="text-white/70 text-lg leading-relaxed mb-4 max-w-xl">
+        Açaí cremoso, textura aveludada e padronizada lote a lote. Abasteça sua açaíteria, delivery ou ponto de venda com estoque garantido, sem atravessador e no preço de quem fabrica.
+      </p>
+      <p class="text-white/45 text-sm font-medium mb-10 italic">
+        ↳ O mercado de açaí cresce 30% ao ano no Brasil. A pergunta é: quem vai lucrar com isso?
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a
+          href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20sou%20%5BNome%5D%20e%20gostaria%20de%20solicitar%20a%20tabela%20de%20pre%C3%A7os%20da%20Baronesas%20para%20o%20meu%20neg%C3%B3cio."
+          target="_blank" rel="noopener noreferrer"
+          class="btn-gold inline-flex items-center justify-center gap-2.5 text-acaiDk font-black text-base px-8 py-4 rounded-xl shadow-2xl"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.526 5.845L.057 23.998l6.303-1.652A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.733.979.995-3.638-.234-.374A9.818 9.818 0 1112 21.818z"/>
+          </svg>
+          Solicitar Tabela de Atacado
+        </a>
+        <a
+          href="#revendedor"
+          class="inline-flex items-center justify-center gap-2 border-2 border-gold/35 text-gold/85 font-bold text-base px-8 py-4 rounded-xl hover:border-gold hover:text-gold transition-colors"
+        >
+          Seja um Distribuidor
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-white/45 text-sm">
+        <div class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-gold shrink-0"></div>Textura Cremosa Padronizada</div>
+        <div class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-gold shrink-0"></div>Congelado em Processo Industrial</div>
+        <div class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-gold shrink-0"></div>Estoque Disponível Todo Dia</div>
+        <div class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-gold shrink-0"></div>Rendimento Garantido por Caixa</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ DIVISOR HERO → STATS ═══ -->
+<div class="wave-divider bg-acaiDk" style="margin-bottom:-2px;">
+  <svg viewBox="0 0 1440 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,16 C360,32 1080,0 1440,16 L1440,32 L0,32 Z" fill="#250606"/>
+    <path d="M0,16 C360,32 1080,0 1440,16" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.35"/>
+  </svg>
+</div>
+
+
+<!-- ═══ STATS ═══ -->
+<section class="bg-acaiDk border-b border-gold/10 py-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-px bg-gold/8 rounded-2xl overflow-hidden">
+      <div class="bg-acaiDk px-6 py-8 text-center reveal">
+        <div class="stat-num text-4xl font-black text-gold mb-2" data-target="30" data-suffix="%+" data-prefix="+">+30%</div>
+        <p class="text-white/45 text-xs uppercase tracking-widest font-medium leading-relaxed">Crescimento anual<br/>do mercado de açaí</p>
+      </div>
+      <div class="bg-acaiDk px-6 py-8 text-center reveal reveal-delay-1">
+        <div class="stat-num text-4xl font-black text-gold mb-2" data-target="200" data-suffix="M+">200M+</div>
+        <p class="text-white/45 text-xs uppercase tracking-widest font-medium leading-relaxed">Brasileiros consomem<br/>açaí regularmente</p>
+      </div>
+      <div class="bg-acaiDk px-6 py-8 text-center reveal reveal-delay-2">
+        <div class="stat-num text-4xl font-black text-gold mb-2" data-target="5" data-prefix="R$" data-suffix="Bi">R$5Bi</div>
+        <p class="text-white/45 text-xs uppercase tracking-widest font-medium leading-relaxed">Mercado nacional<br/>de açaí em 2024</p>
+      </div>
+      <div class="bg-acaiDk px-6 py-8 text-center reveal reveal-delay-3">
+        <div class="stat-num text-4xl font-black text-gold mb-2" data-target="0">0</div>
+        <p class="text-white/45 text-xs uppercase tracking-widest font-medium leading-relaxed">Intermediários entre<br/>você e a Baronesas</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ DIVISOR STATS → PERFIL ═══ -->
+<div class="wave-divider" style="background:#250606; margin-bottom:-2px;">
+  <svg viewBox="0 0 1440 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,0 C480,48 960,0 1440,32 L1440,48 L0,48 Z" fill="#FAF8F5"/>
+    <path d="M0,0 C480,48 960,0 1440,32" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.25"/>
+  </svg>
+</div>
+
+
+<!-- ═══ SEGMENTAÇÃO ═══ -->
+<section id="perfil" class="py-24 lg:py-32 bg-cream">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-16 reveal">
+      <span class="text-xs font-black tracking-[.22em] uppercase text-dark/35">Atendimento Segmentado</span>
+      <h2 class="font-display text-3xl sm:text-4xl text-dark mt-3 aurum-c" style="font-weight:700;">Qual é o seu perfil?</h2>
+      <p class="text-dark/50 mt-7 text-base max-w-lg mx-auto">Do ponto fixo ao distribuidor regional, condição e volume certos para cada operação.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+
+      <!-- Revendedor -->
+      <div class="lift bg-white border border-dark/8 rounded-2xl p-8 flex flex-col reveal">
+        <div class="w-12 h-12 rounded-2xl bg-acai/8 flex items-center justify-center mb-6">
+          <svg class="w-6 h-6 text-acai" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.016a3.001 3.001 0 003.75.614m-16.5 0a3.004 3.004 0 01-.621-4.72L4.318 3.44A1.5 1.5 0 015.378 3h13.243a1.5 1.5 0 011.06.44l1.19 1.189a3 3 0 01-.621 4.72m-13.5 8.65h3.75a.75.75 0 00.75-.75V13.5a.75.75 0 00-.75-.75H6.75a.75.75 0 00-.75.75v3.75c0 .415.336.75.75.75z"/>
+          </svg>
+        </div>
+        <span class="text-[11px] font-black tracking-widest uppercase text-gold mb-2">Perfil A · Revendedor</span>
+        <h3 class="text-xl font-black text-dark mb-3">Açaíteria, Lanchonete<br/>ou Delivery de Açaí</h3>
+        <p class="text-dark/55 text-sm leading-relaxed mb-6">
+          Você vende açaí direto ao consumidor final e precisa de <strong class="text-dark">giro rápido, textura consistente e preço que deixe margem</strong>. A Baronesas elimina o atacadista e entrega o litro a preço de fabricante.
+        </p>
+        <ul class="space-y-2.5 mb-8 text-sm text-dark/60">
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            Pedido mínimo acessível. Comece sem estoque pesado
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            Açaí cremoso padronizado. Mesmo sabor toda semana
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            Retirada ou entrega, você escolhe a logística
+          </li>
+        </ul>
+        <a
+          href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20sou%20%5BNome%5D%20e%20tenho%20uma%20aba%C3%A7aiteria%2Flanchonete.%20Gostaria%20de%20ver%20as%20condi%C3%A7%C3%B5es%20de%20revendedor%20da%20Baronesas."
+          target="_blank" rel="noopener noreferrer"
+          class="mt-auto btn-gold inline-flex items-center justify-center gap-2 text-acaiDk font-bold text-sm px-6 py-3.5 rounded-xl"
+        >
+          Ver Condições de Revendedor
+        </a>
+      </div>
+
+      <!-- Distribuidor -->
+      <div class="lift bg-acaiDk rounded-2xl p-8 flex flex-col relative overflow-hidden reveal reveal-delay-2">
+        <div class="absolute -top-10 -right-10 w-36 h-36 rounded-full bg-berry/15 blur-2xl pointer-events-none"></div>
+        <div class="absolute -bottom-8 -left-8 w-28 h-28 rounded-full bg-gold/6 blur-xl pointer-events-none"></div>
+
+        <div class="w-12 h-12 rounded-2xl bg-gold/10 border border-gold/20 flex items-center justify-center mb-6 relative z-10">
+          <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/>
+          </svg>
+        </div>
+        <span class="text-[11px] font-black tracking-widest uppercase text-gold mb-2 relative z-10">Perfil B · Prioridade</span>
+        <h3 class="text-xl font-black text-white mb-3 relative z-10">Distribuidor Regional<br/>de Açaí</h3>
+        <p class="text-white/65 text-sm leading-relaxed mb-6 relative z-10">
+          Você abastece múltiplos pontos na sua região e precisa de <strong class="text-white">volume garantido, preço de atacado máximo e parceiro que não falha no estoque</strong>. Direto do fabricante, com prioridade de produção.
+        </p>
+        <ul class="space-y-2.5 mb-8 text-sm text-white/65 relative z-10">
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            Preço por litro mais baixo da tabela, volume máximo
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            Reserva de produção. Seu lote não some no pico
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            Gerente comercial exclusivo. Diretor atende diretamente
+          </li>
+        </ul>
+        <a
+          href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20sou%20distribuidor%20de%20a%C3%A7a%C3%AD%20na%20minha%20regi%C3%A3o%20e%20tenho%20interesse%20em%20fechar%20parceria%20com%20a%20Baronesas%20como%20fornecedor."
+          target="_blank" rel="noopener noreferrer"
+          class="mt-auto btn-gold inline-flex items-center justify-center gap-2 text-acaiDk font-bold text-sm px-6 py-3.5 rounded-xl relative z-10"
+        >
+          Falar com Diretor Comercial
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ PRODUTOS (BENTO GRID) ═══ -->
+<section id="produtos" class="py-24 lg:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="mb-16 reveal">
+      <span class="text-[11px] font-black tracking-[.22em] uppercase text-dark/35">Portfólio Industrial</span>
+      <h2 class="font-display text-3xl sm:text-4xl text-dark mt-3 aurum" style="font-weight:700;">Açaí Cremoso em Dois Formatos</h2>
+      <p class="text-dark/50 mt-7 text-base max-w-2xl">Mesma qualidade industrial, formatos escolhidos para encaixar no volume e operação de cada cliente.</p>
+    </div>
+
+    <!-- Bento: 5L = 2 cols, 10L = 3 cols em md:grid-cols-5 -->
+    <div class="grid grid-cols-1 md:grid-cols-5 gap-6 mb-16">
+
+      <!-- 5L — 2/5 -->
+      <div class="lift bg-acaiDk rounded-2xl overflow-hidden flex flex-col md:col-span-2 reveal">
+        <div class="relative flex items-end justify-center bg-gradient-to-b from-acaiMd to-acaiDk px-6 pt-8 pb-4 group" style="min-height:300px;">
+          <img
+            src="pote-5l.png"
+            alt="Pote Baronesas 5 litros"
+            class="pote-img w-full object-contain drop-shadow-2xl"
+            style="max-height:260px;"
+            loading="lazy"
+          />
+          <div class="absolute top-4 left-4">
+            <span class="bg-white/10 backdrop-blur-sm border border-white/15 text-white text-[11px] font-black px-3 py-1.5 rounded-full uppercase tracking-wider">5 Litros</span>
+          </div>
+          <div class="absolute top-4 right-4">
+            <span class="bg-gold text-acaiDk text-[11px] font-black px-3 py-1.5 rounded-full uppercase tracking-wider shadow">Giro Rápido</span>
+          </div>
+        </div>
+        <div class="p-6 border-t border-white/8 flex flex-col gap-4 flex-1">
+          <div>
+            <h3 class="text-xl font-black text-white mb-1">Caixa 5L</h3>
+            <p class="text-white/55 text-sm leading-relaxed">
+              Ideal para <strong class="text-white/80">açaíterias menores, cafeterias e delivery</strong>. Giro diário, sem produto parado.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <div class="bg-white/6 rounded-xl px-4 py-3 border border-white/8">
+              <p class="text-white/35 text-[10px] uppercase tracking-widest font-bold mb-0.5">Rendimento</p>
+              <p class="text-white font-black text-sm">~50 porções</p>
+            </div>
+            <div class="bg-white/6 rounded-xl px-4 py-3 border border-white/8">
+              <p class="text-white/35 text-[10px] uppercase tracking-widest font-bold mb-0.5">Rotatividade</p>
+              <p class="text-gold font-black text-sm">Alta · diária</p>
+            </div>
+          </div>
+          <a
+            href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20a%C3%A7a%C3%AD%20em%20caixa%20de%205L%20da%20Baronesas.%20Pode%20me%20enviar%20a%20tabela%20de%20pre%C3%A7os%3F"
+            target="_blank" rel="noopener noreferrer"
+            class="mt-auto w-full btn-gold inline-flex items-center justify-center gap-2 text-acaiDk font-bold text-sm px-6 py-3.5 rounded-xl"
+          >
+            Tabela de Preços · Caixa 5L
+          </a>
+        </div>
+      </div>
+
+      <!-- 10L — 3/5 (destaque) -->
+      <div class="lift bg-acaiDk rounded-2xl overflow-hidden flex flex-col md:col-span-3 relative reveal reveal-delay-2">
+        <div class="absolute -top-px left-1/2 -translate-x-1/2 z-20">
+          <span class="bg-gold text-acaiDk text-[11px] font-black px-4 py-1.5 rounded-b-xl uppercase tracking-wider shadow-lg">★ Mais Margem por Litro</span>
+        </div>
+        <div class="relative flex items-end justify-center bg-gradient-to-b from-acai to-acaiDk px-8 pt-10 pb-4 group" style="min-height:340px;">
+          <img
+            src="pote-10l.png"
+            alt="Pote Baronesas 10 litros"
+            class="pote-img w-full object-contain drop-shadow-2xl"
+            style="max-height:300px;"
+            loading="lazy"
+          />
+          <div class="absolute top-4 left-4 z-10">
+            <span class="bg-white/10 backdrop-blur-sm border border-white/15 text-white text-[11px] font-black px-3 py-1.5 rounded-full uppercase tracking-wider">10 Litros</span>
+          </div>
+          <!-- Glow decorativo -->
+          <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-48 h-16 bg-gold/10 blur-2xl rounded-full pointer-events-none"></div>
+        </div>
+        <div class="p-7 border-t border-white/8 flex flex-col gap-4 flex-1">
+          <div>
+            <h3 class="text-2xl font-black text-white mb-1">Caixa 10L</h3>
+            <p class="text-white/55 text-sm leading-relaxed">
+              Para <strong class="text-white/80">distribuidores e açaíterias de alto movimento</strong>. Menor custo por litro, máxima margem em cada pedido.
+            </p>
+          </div>
+          <div class="grid grid-cols-3 gap-2">
+            <div class="bg-white/6 rounded-xl px-4 py-3 border border-white/8">
+              <p class="text-white/35 text-[10px] uppercase tracking-widest font-bold mb-0.5">Rendimento</p>
+              <p class="text-white font-black text-sm">~100 porções</p>
+            </div>
+            <div class="bg-white/6 rounded-xl px-4 py-3 border border-white/8">
+              <p class="text-white/35 text-[10px] uppercase tracking-widest font-bold mb-0.5">Custo/litro</p>
+              <p class="text-gold font-black text-sm">Menor da tabela</p>
+            </div>
+            <div class="bg-white/6 rounded-xl px-4 py-3 border border-white/8">
+              <p class="text-white/35 text-[10px] uppercase tracking-widest font-bold mb-0.5">Volume</p>
+              <p class="text-white font-black text-sm">Alto · atacado</p>
+            </div>
+          </div>
+          <a
+            href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20a%C3%A7a%C3%AD%20em%20caixa%20de%2010L%20da%20Baronesas%20para%20minha%20opera%C3%A7%C3%A3o.%20Pode%20me%20enviar%20a%20tabela%20de%20atacado%3F"
+            target="_blank" rel="noopener noreferrer"
+            class="mt-auto w-full btn-gold inline-flex items-center justify-center gap-2 text-acaiDk font-bold text-base px-6 py-4 rounded-xl"
+          >
+            Tabela de Preços · Caixa 10L
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Por que Baronesas — com macro bg -->
+    <div class="relative bg-acaiDk rounded-2xl overflow-hidden p-8 lg:p-12 reveal">
+      <!-- Fundo macro açaí decorativo -->
+      <div class="absolute inset-0 macro-bg opacity-[0.07] pointer-events-none"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-acaiDk via-acaiDk/95 to-acaiDk/80 pointer-events-none"></div>
+
+      <div class="relative z-10">
+        <div class="text-center mb-12">
+          <h3 class="font-display text-2xl sm:text-3xl text-white" style="font-weight:700;">Por que o seu açaí tem que ser Baronesas?</h3>
+          <p class="text-white/45 mt-3 text-sm max-w-xl mx-auto">O açaí ruim ou inconsistente custa caro: cliente perdido, reclamação, reputação.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+          <div class="flex flex-col items-center text-center reveal">
+            <div class="w-16 h-16 rounded-2xl bg-gold/10 border border-gold/20 flex items-center justify-center mb-5 shrink-0">
+              <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"/>
+              </svg>
+            </div>
+            <h4 class="font-black text-white text-base mb-2">Alta Rotatividade</h4>
+            <p class="text-white/50 text-sm leading-relaxed">Açaí é o produto alimentício com maior velocidade de venda no Brasil. Você compra hoje, vende em dias. Capital de giro sempre girando.</p>
+          </div>
+
+          <div class="flex flex-col items-center text-center reveal reveal-delay-2">
+            <div class="w-16 h-16 rounded-2xl bg-gold/10 border border-gold/20 flex items-center justify-center mb-5 shrink-0">
+              <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/>
+              </svg>
+            </div>
+            <h4 class="font-black text-white text-base mb-2">Estoque Estável Todo Dia</h4>
+            <p class="text-white/50 text-sm leading-relaxed">Sem o "acabou o açaí" nos fins de semana, exatamente quando você mais vende. Produção contínua que garante seu abastecimento.</p>
+          </div>
+
+          <div class="flex flex-col items-center text-center reveal reveal-delay-4">
+            <div class="w-16 h-16 rounded-2xl bg-gold/10 border border-gold/20 flex items-center justify-center mb-5 shrink-0">
+              <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"/>
+              </svg>
+            </div>
+            <h4 class="font-black text-white text-base mb-2">Textura Padronizada Lote a Lote</h4>
+            <p class="text-white/50 text-sm leading-relaxed">Mesma cremosidade, mesma cor, mesmo sabor em cada caixa. Seu cliente volta porque o açaí está sempre igual, e fidelização vale ouro.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ DIVISOR PRODUTOS → REVENDEDOR ═══ -->
+<div class="wave-divider bg-white" style="margin-bottom:-2px;">
+  <svg viewBox="0 0 1440 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,40 C360,0 1080,40 1440,10 L1440,40 Z" fill="#3D0B0B"/>
+    <path d="M0,40 C360,0 1080,40 1440,10" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.3"/>
+  </svg>
+</div>
+
+
+<!-- ═══ SEJA UM REVENDEDOR ═══ -->
+<section id="revendedor" class="py-24 lg:py-32 bg-acai relative overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(circle at 15% 50%, rgba(75,0,130,0.2) 0%, transparent 50%), radial-gradient(circle at 85% 20%, rgba(212,175,55,0.06) 0%, transparent 40%);"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto text-center">
+
+      <span class="inline-flex items-center gap-2 bg-gold/10 border border-gold/20 text-gold text-[11px] font-black tracking-[.18em] uppercase px-4 py-1.5 rounded-full mb-7 reveal">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"/><circle cx="7" cy="14" r="3"/><circle cx="17" cy="14" r="3"/><circle cx="12" cy="19" r="2.5"/>
+        </svg>
+        Programa de Revendedores Baronesas
+      </span>
+
+      <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl text-white mb-6 leading-tight reveal" style="font-weight:700;">
+        Venda açaí que o mercado quer.<br/>
+        <span class="text-gold not-italic">Aumente seu faturamento em até 40%.</span>
+      </h2>
+
+      <p class="text-white/65 text-lg leading-relaxed mb-12 max-w-2xl mx-auto reveal">
+        Açaí tem a maior margem de revenda entre os produtos de food service no Brasil. Com a Baronesas como fornecedora direta, você elimina o atacadista e captura essa margem inteira, com logística facilitada e suporte direto do fabricante.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12 text-left">
+        <div class="bg-white/6 backdrop-blur-sm border border-white/10 rounded-2xl p-6 reveal">
+          <div class="text-4xl font-black text-gold mb-2 stat-num">40%</div>
+          <p class="text-white/60 text-sm leading-relaxed">Aumento potencial eliminando o atacadista da cadeia</p>
+        </div>
+        <div class="bg-white/6 backdrop-blur-sm border border-white/10 rounded-2xl p-6 reveal reveal-delay-2">
+          <div class="text-4xl font-black text-gold mb-2 stat-num">48h</div>
+          <p class="text-white/60 text-sm leading-relaxed">Prazo médio de entrega regional</p>
+        </div>
+        <div class="bg-white/6 backdrop-blur-sm border border-white/10 rounded-2xl p-6 reveal reveal-delay-4">
+          <div class="text-4xl font-black text-gold mb-2 stat-num">0</div>
+          <p class="text-white/60 text-sm leading-relaxed">Intermediários entre o freezer da fábrica e o seu negócio</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center reveal">
+        <a
+          href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20quero%20ser%20revendedor%20de%20a%C3%A7a%C3%AD%20da%20Baronesas.%20Pode%20me%20explicar%20como%20funciona%20o%20programa%20e%20me%20enviar%20a%20tabela%20de%20pre%C3%A7os%3F"
+          target="_blank" rel="noopener noreferrer"
+          class="btn-gold inline-flex items-center justify-center gap-2.5 text-acaiDk font-black text-base px-8 py-4 rounded-xl shadow-2xl"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.526 5.845L.057 23.998l6.303-1.652A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.733.979.995-3.638-.234-.374A9.818 9.818 0 1112 21.818z"/>
+          </svg>
+          Quero Ser Revendedor de Açaí
+        </a>
+        <a
+          href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20a%20tabela%20de%20pre%C3%A7os%20de%20atacado%20da%20Baronesas."
+          target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 border-2 border-gold/30 text-gold/80 font-bold text-base px-8 py-4 rounded-xl hover:border-gold hover:text-gold transition-colors"
+        >
+          Ver Tabela de Atacado
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ DIVISOR REVENDEDOR → LOGÍSTICA ═══ -->
+<div class="wave-divider bg-acai" style="margin-bottom:-2px;">
+  <svg viewBox="0 0 1440 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,0 C480,40 960,0 1440,30 L1440,40 L0,40 Z" fill="#FAF8F5"/>
+    <path d="M0,0 C480,40 960,0 1440,30" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.25"/>
+  </svg>
+</div>
+
+
+<!-- ═══ LOGÍSTICA & CONTATO ═══ -->
+<section id="logistica" class="py-24 lg:py-32 bg-cream">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="mb-14 reveal">
+      <span class="text-[11px] font-black tracking-[.22em] uppercase text-dark/35">Retirada ou Entrega</span>
+      <h2 class="font-display text-3xl sm:text-4xl text-dark mt-3 aurum" style="font-weight:700;">Você decide a logística.</h2>
+      <p class="text-dark/50 mt-7 text-base max-w-xl">Atendemos retirada no local ou entrega na região. Horário estendido para encaixar na sua operação.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+      <div class="space-y-5">
+
+        <div class="bg-white rounded-2xl border border-dark/8 p-6 flex items-start gap-4 reveal">
+          <div class="w-11 h-11 rounded-2xl bg-acai flex items-center justify-center shrink-0 mt-0.5">
+            <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-black text-dark mb-1">Fábrica Baronesas</h3>
+            <p class="text-dark/60 text-sm leading-relaxed">
+              Rua B, 178, Terras de São Joaquim 3<br/>
+              Ibitinga, SP, 14948-444
+            </p>
+            <a
+              href="https://maps.google.com/?q=Rua+B+178+Terras+de+São+Joaquim+3+Ibitinga+SP+14948-444"
+              target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1 text-acai text-xs font-bold mt-2 hover:text-gold transition-colors"
+            >
+              Abrir no Google Maps
+              <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-dark/8 p-6 reveal">
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-11 h-11 rounded-2xl bg-acai flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-black text-dark">Horário de Atendimento</h3>
+          </div>
+          <div class="space-y-1">
+            <div class="flex justify-between items-center py-2.5 border-b border-dark/6">
+              <span class="text-sm font-bold text-dark">Segunda-feira</span>
+              <span class="text-sm text-dark/60 font-mono font-semibold">10:00 – 18:30</span>
+            </div>
+            <div class="flex justify-between items-center py-2.5 border-b border-dark/6">
+              <div class="flex items-center gap-2">
+                <span class="text-sm font-bold text-dark">Terça a Sexta</span>
+                <span class="text-[10px] bg-gold/12 text-goldDk font-bold px-2 py-0.5 rounded-full uppercase tracking-wide">estendido</span>
+              </div>
+              <span class="text-sm text-dark/60 font-mono font-semibold">10:00 – 22:00</span>
+            </div>
+            <div class="flex justify-between items-center py-2.5">
+              <div class="flex items-center gap-2">
+                <span class="text-sm font-bold text-dark">Sáb e Dom</span>
+                <span class="text-[10px] bg-gold/12 text-goldDk font-bold px-2 py-0.5 rounded-full uppercase tracking-wide">fim de semana</span>
+              </div>
+              <span class="text-sm text-dark/60 font-mono font-semibold">13:00 – 22:00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-acaiDk rounded-2xl p-6 reveal">
+          <h3 class="font-black text-white mb-2">Fale com o Comercial Agora</h3>
+          <p class="text-white/55 text-sm mb-5">Nosso consultor responde em minutos. Solicite tabela, tire dúvidas, feche pedido.</p>
+          <a
+            href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20sou%20%5BNome%5D%20e%20gostaria%20de%20solicitar%20a%20tabela%20de%20pre%C3%A7os%20da%20Baronesas%20para%20o%20meu%20neg%C3%B3cio."
+            target="_blank" rel="noopener noreferrer"
+            class="btn-gold inline-flex items-center gap-2 text-acaiDk font-bold text-sm px-6 py-3 rounded-xl w-full justify-center"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.526 5.845L.057 23.998l6.303-1.652A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.733.979.995-3.638-.234-.374A9.818 9.818 0 1112 21.818z"/>
+            </svg>
+            (16) 99141-5249 · WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden border border-dark/8 shadow-sm h-full min-h-[460px] reveal reveal-delay-2">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3699.0!2d-48.83!3d-21.75!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sRua+B%2C+178%2C+Terras+de+São+Joaquim+3%2C+Ibitinga%2C+SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+          width="100%" height="100%"
+          style="border:0; min-height:460px;"
+          allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localização Baronesas Açaí Industrial"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ FOOTER com curva SVG ═══ -->
+<div class="wave-divider bg-cream" style="margin-bottom:-2px;">
+  <svg viewBox="0 0 1440 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,48 C360,0 1080,48 1440,16 L1440,48 Z" fill="#111111"/>
+    <path d="M0,48 C360,0 1080,48 1440,16" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.3"/>
+  </svg>
+</div>
+
+<footer class="bg-dark text-white pt-14 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+
+      <div>
+        <div class="flex items-center mb-6">
+          <div class="inline-flex items-center justify-center bg-white rounded-xl border border-gold/20 p-1.5">
+            <img src="logo.png" alt="Baronesas Indústria de Açaí" class="h-12 w-auto object-contain" />
+          </div>
+        </div>
+        <p class="text-white/40 text-sm leading-relaxed max-w-xs mb-4">
+          Fabricante industrial de açaí cremoso congelado. Qualidade padronizada e estoque garantido, direto da fábrica.
+        </p>
+        <p class="text-white/20 text-xs">CNPJ: XX.XXX.XXX/XXXX-XX</p>
+      </div>
+
+      <div>
+        <h4 class="text-white/30 text-[10px] font-black tracking-[.22em] uppercase mb-5">Navegação</h4>
+        <nav class="space-y-2.5">
+          <a href="#produtos"   class="block text-white/55 hover:text-gold text-sm transition-colors">Açaí 5L e 10L</a>
+          <a href="#perfil"     class="block text-white/55 hover:text-gold text-sm transition-colors">Qual é seu perfil?</a>
+          <a href="#revendedor" class="block text-white/55 hover:text-gold text-sm transition-colors">Seja um Revendedor</a>
+          <a href="#logistica"  class="block text-white/55 hover:text-gold text-sm transition-colors">Localização e Horários</a>
+        </nav>
+      </div>
+
+      <div>
+        <h4 class="text-white/30 text-[10px] font-black tracking-[.22em] uppercase mb-5">Contato Comercial</h4>
+        <p class="text-white/55 text-sm mb-1">Rua B, 178, Terras de São Joaquim 3</p>
+        <p class="text-white/55 text-sm mb-6">Ibitinga, SP, 14948-444</p>
+        <a
+          href="https://wa.me/5516991415249?text=Ol%C3%A1%2C%20sou%20%5BNome%5D%20e%20gostaria%20de%20solicitar%20a%20tabela%20de%20pre%C3%A7os%20da%20Baronesas%20para%20o%20meu%20neg%C3%B3cio."
+          target="_blank" rel="noopener noreferrer"
+          class="btn-gold inline-flex items-center gap-2 text-acaiDk font-bold text-sm px-5 py-3 rounded-xl"
+        >
+          Solicitar Tabela de Atacado
+        </a>
+      </div>
+    </div>
+
+    <div class="border-t border-white/8 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <p class="text-white/20 text-xs">© 2025 Baronesas Indústria de Açaí. Todos os direitos reservados.</p>
+      <p class="text-white/12 text-xs">Açaí Cremoso Congelado · Caixas 5L e 10L · Atacado B2B</p>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+  // ─── 1. Scroll Reveal ───
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        revealObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // ─── 2. Parallax hero pote ───
+  const heroPx = document.querySelector('.hero-parallax');
+  if (heroPx) {
+    window.addEventListener('scroll', () => {
+      heroPx.style.transform = `translateY(${window.scrollY * 0.12}px)`;
+    }, { passive: true });
+  }
+
+  // ─── 3. Stats counter ───
+  function animateCount(el) {
+    const target = parseInt(el.dataset.target, 10);
+    const prefix = el.dataset.prefix || '';
+    const suffix = el.dataset.suffix || '';
+    const duration = 1400;
+    const start = performance.now();
+    const update = (now) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const ease = 1 - Math.pow(1 - progress, 3);
+      el.textContent = prefix + Math.round(ease * target) + suffix;
+      if (progress < 1) requestAnimationFrame(update);
+    };
+    requestAnimationFrame(update);
+  }
+
+  const statEls = document.querySelectorAll('[data-target]');
+  const statObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        animateCount(e.target);
+        statObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  statEls.forEach(el => statObserver.observe(el));
+
+  // ─── 4. Navbar scroll state ───
+  const siteHeader = document.getElementById('site-header');
+  const navInner = siteHeader.querySelector('.nav-inner');
+  function updateNavbar() {
+    const scrolled = window.scrollY > 40;
+    siteHeader.classList.toggle('at-top', !scrolled);
+    siteHeader.classList.toggle('scrolled', scrolled);
+    navInner.style.height = scrolled ? '64px' : '88px';
+  }
+  updateNavbar();
+  window.addEventListener('scroll', updateNavbar, { passive: true });
+
+  // ─── 5. Mobile menu toggle ───
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+    menuBtn.style.color = isOpen ? '#D4AF37' : '';
+    iconOpen.classList.toggle('hidden', isOpen);
+    iconClose.classList.toggle('hidden', !isOpen);
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileMenu.classList.remove('open');
+    menuBtn.style.color = '';
+    iconOpen.classList.remove('hidden');
+    iconClose.classList.add('hidden');
+  }));
+
+  // ─── 6. Scroll-spy ───
+  const navLinks = document.querySelectorAll('.nav-link[data-section]');
+  const spySections = ['produtos', 'revendedor', 'logistica']
+    .map(id => document.getElementById(id)).filter(Boolean);
+  const spyObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        navLinks.forEach(l => l.classList.toggle('active', l.dataset.section === e.target.id));
+      }
+    });
+  }, { threshold: 0.3, rootMargin: '-10% 0px -60% 0px' });
+  spySections.forEach(s => spyObserver.observe(s));
+</script>
+
+</body>
+</html>
